@@ -551,6 +551,8 @@ fn locale_for(system: &str) -> &'static str {
     } else if is_language(&lower, "pt") {
         // Portugal's Portuguese reads Brazilian text far better than English.
         "pt-BR"
+    } else if is_language(&lower, "ru") {
+        "ru"
     } else {
         "en"
     }
